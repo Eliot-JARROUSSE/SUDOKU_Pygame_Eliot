@@ -1,0 +1,62 @@
+Projet PYGAME NSI TERMINALE
+
+ * Autheur : ELIOT JARROUSSE
+ * Statut : ELEVE (Terminale)
+ * Licence : [CC] BY (http://creativecommons.org/licenses/by/4.0/)
+
+
+L'ensemble des sprites et images ont été réalisé par mes soins à l'aide
+du logiciel en ligne https://www.pixilart.com/.
+à l'exception de l'image d'étoile (https://opengameart.org/users/galangpiliang)
+et les image de chargement (canva)
+
+#############################################################################
+############################################################################# 
+
+Description du projet:
+  Le projet consiste à la mise en place d'un générateur de sudoku grâce à pygame.
+
+#############################################################################
+#############################################################################
+
+Etat actuel:
+
+  Dans l'objectif de la mise en place du projet, un ensemble de classes d'objets ont
+ été mis en place. La classe bouton, la classe clavier, la classe d'entrée de texte,
+ la classe image(groupe de sprite), la classe trajet, la classe interaction et enfin la classe sudoku.
+ L'ensemble de ces classes sont dépendentes de cette manière: 
+
+ Interaction > boutons > clavier > sudoku
+                                 > entrée de texte
+ trajet > image > sudoku
+
+ de plus l'ensemble des interactions nécéssitent une mise en place spéciale (dans la partie principale).
+ L'ensemble est néanmoins fonctionnel, le programe permet la génération et l'affichage de sudoku selon 
+ 5 niveaux de difficultés représenté par des étoiles. La bibliothèque pygame permet l'enregistrement 
+ des sudokus dans l'ordinateur au format png, via l'explorateur de fichier de Tk-inter.
+
+#############################################################################
+############################################################################# 
+
+Prochaines étapes:
+
+ * Ajouter de la documentation + commentaire  |  afin d'ameliorer la lisibilité du code ETAT: RESOLU
+ * Régler les problèmes de performence >
+    * Metre en place un menu de chargement pour les sudoku par la mise en place de fonctions synchrones ETAT: RESOLU
+    * minimiser l'ensemble des opérations effectué chaques boucles (optimiser quoi) ETAT: RESOLU
+ * Améliorer la modalité du code pour en faire une bibliothèque fonctionnelle dans d'autres projets >
+    * modifier le système d'évenements ETAT: RESOLU/EN COURS
+
+principales difficultés:
+
+difficile : ⚫⚫⚫⚫⚫
+facile : ⚫⚪⚪⚪⚪
+
+ * mettre en place un sudoku fonctionnel ---------------- ⚫⚫⚫⚫⚫
+ * permetre les interaction avec la souris (boutons) ---- ⚫⚫⚫⚪⚪
+ * simplifier et unifier la gestion des touches (clavier) ⚫⚫⚫⚫⚪
+ * permetre une gestion facile des images (image) ------- ⚫⚫⚪⚪⚪
+ * gérer l'affichage et l'interaction du sudoku --------- ⚫⚫⚪⚪⚪
+ * design ----------------------------------------------- ⚫⚪⚪⚪⚪
+ * aider les autres dans leurs projets ------------------ ⚫⚫⚫⚫⚪
+
